@@ -1,3 +1,5 @@
+<img src="src/renderer/assets/clubdesk-logo.png" alt="ClubDesk icon" width="112" height="112">
+
 # ClubDesk
 
 ClubDesk is a Windows program for Clubhouse rooms. Join, host and moderate rooms from your computer, in a full window or a small phone-sized one.
