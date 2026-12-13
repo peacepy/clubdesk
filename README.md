@@ -54,7 +54,7 @@ Everything above is free, with up to 2 accounts. **ClubDesk Premium** adds:
 
 Try Premium free for 7 days, once for each Clubhouse account. After that it costs ₹499 for 30 days. You pay once with Razorpay, and nothing is taken again by itself.
 
-To start, press **Buy Premium** at the top of ClubDesk. See also the [prices](https://clubdesk.aman-akp54.workers.dev/pricing), [terms](https://clubdesk.aman-akp54.workers.dev/terms) and [refund policy](https://clubdesk.aman-akp54.workers.dev/refunds).
+To start, press **Buy Premium** at the top of ClubDesk. See also the [prices](https://clubdesk.peacehouse.workers.dev/pricing), [terms](https://clubdesk.peacehouse.workers.dev/terms) and [refund policy](https://clubdesk.peacehouse.workers.dev/refunds).
 
 ## Updates
 
@@ -64,7 +64,7 @@ ClubDesk checks this page for new versions. When there is one, you need to insta
 
 - Your Clubhouse sign-in is saved on your own computer. Do not share the files in `%APPDATA%\clubdesk`, because they can open your account.
 - Clubhouse can limit accounts that use unofficial programs. You use ClubDesk at your own risk.
-- Read the full [privacy policy](https://clubdesk.aman-akp54.workers.dev/privacy).
+- Read the full [privacy policy](https://clubdesk.peacehouse.workers.dev/privacy).
 
 ## Help
 
